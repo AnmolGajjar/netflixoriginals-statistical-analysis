@@ -1,0 +1,14 @@
+.DS_Store
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+data/raw/
+data/private/
+data/cache/*.private.json
+data/processed/*.duckdb
+*.duckdb.wal

@@ -1,0 +1,338 @@
+{
+  "drama project 01|2017": {
+    "tmdb_id": 10000,
+    "tmdb_popularity": 28.154,
+    "tmdb_vote_average": 5.22,
+    "tmdb_vote_count": 2543,
+    "tmdb_release_date": "2017-01-05"
+  },
+  "drama project 02|2018": {
+    "tmdb_id": 10001,
+    "tmdb_popularity": 17.421,
+    "tmdb_vote_average": 6.42,
+    "tmdb_vote_count": 929,
+    "tmdb_release_date": "2018-03-07"
+  },
+  "drama project 03|2019": {
+    "tmdb_id": 10002,
+    "tmdb_popularity": 20.691,
+    "tmdb_vote_average": 7.31,
+    "tmdb_vote_count": 2037,
+    "tmdb_release_date": "2019-05-09"
+  },
+  "drama project 04|2020": {
+    "tmdb_id": 10003,
+    "tmdb_popularity": 13.046,
+    "tmdb_vote_average": 6.88,
+    "tmdb_vote_count": 1288,
+    "tmdb_release_date": "2020-07-11"
+  },
+  "drama project 05|2021": {
+    "tmdb_id": 10004,
+    "tmdb_popularity": 34.818,
+    "tmdb_vote_average": 6.11,
+    "tmdb_vote_count": 3588,
+    "tmdb_release_date": "2021-09-13"
+  },
+  "drama project 06|2022": {
+    "tmdb_id": 10005,
+    "tmdb_popularity": 23.676,
+    "tmdb_vote_average": 7.19,
+    "tmdb_vote_count": 1302,
+    "tmdb_release_date": "2022-11-15"
+  },
+  "drama project 07|2017": {
+    "tmdb_id": 10006,
+    "tmdb_popularity": 15.951,
+    "tmdb_vote_average": 6.78,
+    "tmdb_vote_count": 1101,
+    "tmdb_release_date": "2017-01-17"
+  },
+  "drama project 08|2018": {
+    "tmdb_id": 10007,
+    "tmdb_popularity": 13.762,
+    "tmdb_vote_average": 6.89,
+    "tmdb_vote_count": 822,
+    "tmdb_release_date": "2018-03-19"
+  },
+  "comedy project 01|2017": {
+    "tmdb_id": 10008,
+    "tmdb_popularity": 15.495,
+    "tmdb_vote_average": 6.65,
+    "tmdb_vote_count": 1507,
+    "tmdb_release_date": "2017-02-05"
+  },
+  "comedy project 02|2018": {
+    "tmdb_id": 10009,
+    "tmdb_popularity": 23.118,
+    "tmdb_vote_average": 6.83,
+    "tmdb_vote_count": 1340,
+    "tmdb_release_date": "2018-04-07"
+  },
+  "comedy project 03|2019": {
+    "tmdb_id": 10010,
+    "tmdb_popularity": 10.851,
+    "tmdb_vote_average": 6.39,
+    "tmdb_vote_count": 1038,
+    "tmdb_release_date": "2019-06-09"
+  },
+  "comedy project 04|2020": {
+    "tmdb_id": 10011,
+    "tmdb_popularity": 40.965,
+    "tmdb_vote_average": 6.54,
+    "tmdb_vote_count": 3623,
+    "tmdb_release_date": "2020-08-11"
+  },
+  "comedy project 05|2021": {
+    "tmdb_id": 10012,
+    "tmdb_popularity": 22.494,
+    "tmdb_vote_average": 6.42,
+    "tmdb_vote_count": 1821,
+    "tmdb_release_date": "2021-10-13"
+  },
+  "comedy project 06|2022": {
+    "tmdb_id": 10013,
+    "tmdb_popularity": 16.978,
+    "tmdb_vote_average": 6.01,
+    "tmdb_vote_count": 1000,
+    "tmdb_release_date": "2022-12-15"
+  },
+  "comedy project 07|2017": {
+    "tmdb_id": 10014,
+    "tmdb_popularity": 13.822,
+    "tmdb_vote_average": 5.76,
+    "tmdb_vote_count": 874,
+    "tmdb_release_date": "2017-02-17"
+  },
+  "comedy project 08|2018": {
+    "tmdb_id": 10015,
+    "tmdb_popularity": 22.451,
+    "tmdb_vote_average": 5.96,
+    "tmdb_vote_count": 1979,
+    "tmdb_release_date": "2018-04-19"
+  },
+  "documentary project 01|2017": {
+    "tmdb_id": 10016,
+    "tmdb_popularity": 18.479,
+    "tmdb_vote_average": 6.06,
+    "tmdb_vote_count": 939,
+    "tmdb_release_date": "2017-03-05"
+  },
+  "documentary project 02|2018": {
+    "tmdb_id": 10017,
+    "tmdb_popularity": 21.881,
+    "tmdb_vote_average": 6.9,
+    "tmdb_vote_count": 1201,
+    "tmdb_release_date": "2018-05-07"
+  },
+  "documentary project 03|2019": {
+    "tmdb_id": 10018,
+    "tmdb_popularity": 17.985,
+    "tmdb_vote_average": 6.14,
+    "tmdb_vote_count": 1546,
+    "tmdb_release_date": "2019-07-09"
+  },
+  "documentary project 04|2020": {
+    "tmdb_id": 10019,
+    "tmdb_popularity": 13.891,
+    "tmdb_vote_average": 5.89,
+    "tmdb_vote_count": 1445,
+    "tmdb_release_date": "2020-09-11"
+  },
+  "documentary project 05|2021": {
+    "tmdb_id": 10020,
+    "tmdb_popularity": 18.535,
+    "tmdb_vote_average": 7.28,
+    "tmdb_vote_count": 1697,
+    "tmdb_release_date": "2021-11-13"
+  },
+  "documentary project 06|2022": {
+    "tmdb_id": 10021,
+    "tmdb_popularity": 18.68,
+    "tmdb_vote_average": 5.72,
+    "tmdb_vote_count": 1394,
+    "tmdb_release_date": "2022-01-15"
+  },
+  "documentary project 07|2017": {
+    "tmdb_id": 10022,
+    "tmdb_popularity": 16.654,
+    "tmdb_vote_average": 7.13,
+    "tmdb_vote_count": 1676,
+    "tmdb_release_date": "2017-03-17"
+  },
+  "documentary project 08|2018": {
+    "tmdb_id": 10023,
+    "tmdb_popularity": 21.973,
+    "tmdb_vote_average": 6.99,
+    "tmdb_vote_count": 1823,
+    "tmdb_release_date": "2018-05-19"
+  },
+  "thriller project 01|2017": {
+    "tmdb_id": 10024,
+    "tmdb_popularity": 25.003,
+    "tmdb_vote_average": 6.88,
+    "tmdb_vote_count": 1927,
+    "tmdb_release_date": "2017-04-05"
+  },
+  "thriller project 02|2018": {
+    "tmdb_id": 10025,
+    "tmdb_popularity": 13.264,
+    "tmdb_vote_average": 6.78,
+    "tmdb_vote_count": 743,
+    "tmdb_release_date": "2018-06-07"
+  },
+  "thriller project 03|2019": {
+    "tmdb_id": 10026,
+    "tmdb_popularity": 30.139,
+    "tmdb_vote_average": 4.94,
+    "tmdb_vote_count": 1400,
+    "tmdb_release_date": "2019-08-09"
+  },
+  "thriller project 04|2020": {
+    "tmdb_id": 10027,
+    "tmdb_popularity": 33.021,
+    "tmdb_vote_average": 7.91,
+    "tmdb_vote_count": 2530,
+    "tmdb_release_date": "2020-10-11"
+  },
+  "thriller project 05|2021": {
+    "tmdb_id": 10028,
+    "tmdb_popularity": 8.676,
+    "tmdb_vote_average": 5.53,
+    "tmdb_vote_count": 540,
+    "tmdb_release_date": "2021-12-13"
+  },
+  "thriller project 06|2022": {
+    "tmdb_id": 10029,
+    "tmdb_popularity": 21.256,
+    "tmdb_vote_average": 6.17,
+    "tmdb_vote_count": 2098,
+    "tmdb_release_date": "2022-02-15"
+  },
+  "thriller project 07|2017": {
+    "tmdb_id": 10030,
+    "tmdb_popularity": 10.659,
+    "tmdb_vote_average": 5.78,
+    "tmdb_vote_count": 945,
+    "tmdb_release_date": "2017-04-17"
+  },
+  "thriller project 08|2018": {
+    "tmdb_id": 10031,
+    "tmdb_popularity": 35.242,
+    "tmdb_vote_average": 5.97,
+    "tmdb_vote_count": 3684,
+    "tmdb_release_date": "2018-06-19"
+  },
+  "animation project 01|2017": {
+    "tmdb_id": 10032,
+    "tmdb_popularity": 61.425,
+    "tmdb_vote_average": 6.78,
+    "tmdb_vote_count": 6077,
+    "tmdb_release_date": "2017-05-05"
+  },
+  "animation project 02|2018": {
+    "tmdb_id": 10033,
+    "tmdb_popularity": 28.029,
+    "tmdb_vote_average": 7.28,
+    "tmdb_vote_count": 2199,
+    "tmdb_release_date": "2018-07-07"
+  },
+  "animation project 03|2019": {
+    "tmdb_id": 10034,
+    "tmdb_popularity": 19.207,
+    "tmdb_vote_average": 6.42,
+    "tmdb_vote_count": 1407,
+    "tmdb_release_date": "2019-09-09"
+  },
+  "animation project 04|2020": {
+    "tmdb_id": 10035,
+    "tmdb_popularity": 25.33,
+    "tmdb_vote_average": 7.83,
+    "tmdb_vote_count": 2610,
+    "tmdb_release_date": "2020-11-11"
+  },
+  "animation project 05|2021": {
+    "tmdb_id": 10036,
+    "tmdb_popularity": 19.591,
+    "tmdb_vote_average": 7.09,
+    "tmdb_vote_count": 1357,
+    "tmdb_release_date": "2021-01-13"
+  },
+  "animation project 06|2022": {
+    "tmdb_id": 10037,
+    "tmdb_popularity": 13.585,
+    "tmdb_vote_average": 7.64,
+    "tmdb_vote_count": 824,
+    "tmdb_release_date": "2022-03-15"
+  },
+  "animation project 07|2017": {
+    "tmdb_id": 10038,
+    "tmdb_popularity": 19.837,
+    "tmdb_vote_average": 6.2,
+    "tmdb_vote_count": 1665,
+    "tmdb_release_date": "2017-05-17"
+  },
+  "animation project 08|2018": {
+    "tmdb_id": 10039,
+    "tmdb_popularity": 19.736,
+    "tmdb_vote_average": 7.13,
+    "tmdb_vote_count": 1530,
+    "tmdb_release_date": "2018-07-19"
+  },
+  "sciencefiction project 01|2017": {
+    "tmdb_id": 10040,
+    "tmdb_popularity": 25.553,
+    "tmdb_vote_average": 6.38,
+    "tmdb_vote_count": 2275,
+    "tmdb_release_date": "2017-06-05"
+  },
+  "sciencefiction project 02|2018": {
+    "tmdb_id": 10041,
+    "tmdb_popularity": 14.176,
+    "tmdb_vote_average": 5.85,
+    "tmdb_vote_count": 822,
+    "tmdb_release_date": "2018-08-07"
+  },
+  "sciencefiction project 03|2019": {
+    "tmdb_id": 10042,
+    "tmdb_popularity": 24.873,
+    "tmdb_vote_average": 6.02,
+    "tmdb_vote_count": 1319,
+    "tmdb_release_date": "2019-10-09"
+  },
+  "sciencefiction project 04|2020": {
+    "tmdb_id": 10043,
+    "tmdb_popularity": 38.522,
+    "tmdb_vote_average": 6.9,
+    "tmdb_vote_count": 3393,
+    "tmdb_release_date": "2020-12-11"
+  },
+  "sciencefiction project 05|2021": {
+    "tmdb_id": 10044,
+    "tmdb_popularity": 22.182,
+    "tmdb_vote_average": 6.18,
+    "tmdb_vote_count": 1798,
+    "tmdb_release_date": "2021-02-13"
+  },
+  "sciencefiction project 06|2022": {
+    "tmdb_id": 10045,
+    "tmdb_popularity": 27.186,
+    "tmdb_vote_average": 7.34,
+    "tmdb_vote_count": 2930,
+    "tmdb_release_date": "2022-04-15"
+  },
+  "sciencefiction project 07|2017": {
+    "tmdb_id": 10046,
+    "tmdb_popularity": 12.698,
+    "tmdb_vote_average": 6.44,
+    "tmdb_vote_count": 1219,
+    "tmdb_release_date": "2017-06-17"
+  },
+  "sciencefiction project 08|2018": {
+    "tmdb_id": 10047,
+    "tmdb_popularity": 18.277,
+    "tmdb_vote_average": 6.03,
+    "tmdb_vote_count": 1098,
+    "tmdb_release_date": "2018-08-19"
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "data_scope": "Bundled workflow uses fictional synthetic titles and TMDB-like cached attributes. Replace the source and cache for real analysis.",
+  "etl": {
+    "input_rows": 49,
+    "duplicate_rows_removed": 1,
+    "invalid_rows_removed": 0,
+    "output_rows": 48,
+    "cache_matches": 48,
+    "missing_tmdb_rows": 0,
+    "imputed_values": {
+      "tmdb_popularity": 0,
+      "tmdb_vote_average": 0,
+      "tmdb_vote_count": 0
+    }
+  },
+  "sql_report_rows": {
+    "01_genre_summary": 6,
+    "02_ranked_titles": 18,
+    "03_yearly_trends": 6,
+    "04_cluster_profiles": 2
+  },
+  "hypothesis_test": {
+    "status": "ok",
+    "method": "Welch independent-samples t-test",
+    "first_genre": "Drama",
+    "second_genre": "Comedy",
+    "n_first": 8,
+    "n_second": 8,
+    "mean_first": 6.6625,
+    "mean_second": 6.262499999999999,
+    "mean_difference": 0.40000000000000036,
+    "mean_difference_95pct_bootstrap_ci": [
+      0.07499999999999929,
+      0.7249999999999996
+    ],
+    "t_statistic": 2.2326443903081428,
+    "p_value": 0.04245338943461561,
+    "cohens_d": 1.1163221951540714,
+    "levene_p_value": 0.8380778791899759,
+    "normality_p_values": {
+      "Drama": 0.8070494150586713,
+      "Comedy": 0.20827765672422605
+    },
+    "interpretation_guardrail": "Observational association only; p-values do not measure practical importance or causality."
+  },
+  "regression": {
+    "status": "ok",
+    "target": "imdb_score",
+    "features": [
+      "runtime",
+      "premiere_year",
+      "tmdb_popularity",
+      "tmdb_vote_count",
+      "genre",
+      "language"
+    ],
+    "excluded_proxy_feature": "tmdb_vote_average",
+    "model": "Ridge(alpha=1.0)",
+    "split": {
+      "train_rows": 36,
+      "test_rows": 12,
+      "random_seed": 42
+    },
+    "r2": -0.1024144970286307,
+    "mae": 0.46574049218376984,
+    "rmse": 0.5946551616141847,
+    "top_coefficients": [
+      {
+        "feature": "categorical__genre_Animation",
+        "coefficient": 0.41346706341061806
+      },
+      {
+        "feature": "categorical__genre_Comedy",
+        "coefficient": -0.23997355221967143
+      },
+      {
+        "feature": "categorical__genre_Science Fiction",
+        "coefficient": -0.18557321100154078
+      },
+      {
+        "feature": "categorical__genre_Thriller",
+        "coefficient": -0.13237111292501016
+      },
+      {
+        "feature": "categorical__genre_Documentary",
+        "coefficient": 0.09699062710100737
+      },
+      {
+        "feature": "categorical__language_Hindi",
+        "coefficient": 0.08694800044374829
+      },
+      {
+        "feature": "numeric__premiere_year",
+        "coefficient": -0.06730453378354777
+      },
+      {
+        "feature": "numeric__runtime",
+        "coefficient": -0.06289970934748668
+      }
+    ],
+    "limitations": "Small observational data, one random split, synthetic sample when using the bundled config, and no claim of causal or production predictive value."
+  },
+  "clustering": {
+    "status": "ok",
+    "selected_k": 2,
+    "selection_rule": "maximum silhouette among configured candidates",
+    "features": [
+      "runtime",
+      "tmdb_popularity",
+      "tmdb_vote_count",
+      "imdb_score"
+    ],
+    "diagnostics": [
+      {
+        "k": 2,
+        "inertia": 132.71201442406948,
+        "silhouette": 0.3773866945474642
+      },
+      {
+        "k": 3,
+        "inertia": 93.83929204588138,
+        "silhouette": 0.31151878955612716
+      },
+      {
+        "k": 4,
+        "inertia": 75.03867389525178,
+        "silhouette": 0.31650757521295186
+      },
+      {
+        "k": 5,
+        "inertia": 60.76005613121511,
+        "silhouette": 0.28782877542894225
+      },
+      {
+        "k": 6,
+        "inertia": 47.10407885292048,
+        "silhouette": 0.32540916976364104
+      }
+    ],
+    "centers_original_units": [
+      {
+        "content_cluster": 0,
+        "runtime": 100.05,
+        "tmdb_popularity": 18.747625,
+        "tmdb_vote_count": 1413.375,
+        "imdb_score": 6.6049999999999995
+      },
+      {
+        "content_cluster": 1,
+        "runtime": 102.375,
+        "tmdb_popularity": 37.416624999999996,
+        "tmdb_vote_count": 3546.0,
+        "imdb_score": 6.35
+      }
+    ],
+    "cluster_counts": {
+      "0": 40,
+      "1": 8
+    },
+    "terminology": "Content archetypes, not customer segments."
+  },
+  "key_findings": [
+    "In this dataset, Animation has the highest mean IMDb score among genres with at least three titles (7.01; n=8).",
+    "The largest observed release count is 12 in 2017.",
+    "Popularity and IMDb score have Spearman rho=-0.012 (p=0.936); this is an association, not a causal estimate.",
+    "The IQR rule flags 1 of 48 runtimes; flags are retained for review rather than automatically deleted.",
+    "K=2 maximizes silhouette among the configured candidates; the labels describe content archetypes, not audience segments."
+  ],
+  "what_i_would_do_with_more_data": [
+    "Use a licensed full Netflix Originals release plus timestamped TMDB snapshots.",
+    "Add acquisition cost, completion, regional availability, and audience-retention outcomes.",
+    "Use temporal validation and repeated cross-validation before discussing prediction quality.",
+    "Analyze title matching errors and uncertainty from missing or changing TMDB attributes."
+  ]
+}

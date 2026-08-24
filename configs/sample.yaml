@@ -1,0 +1,11 @@
+source_path: data/sample/netflix_originals_sample.csv
+tmdb_cache_path: data/cache/tmdb_cache.json
+fetch_tmdb: false
+processed_path: data/processed/netflix_enriched.csv
+database_path: data/processed/netflix_analytics.duckdb
+sql_directory: sql
+report_directory: reports
+random_seed: 42
+test_size: 0.25
+cluster_k_min: 2
+cluster_k_max: 6

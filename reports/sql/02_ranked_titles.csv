@@ -1,0 +1,19 @@
+title,genre,premiere_year,imdb_score,tmdb_vote_count,vote_evidence,score_rank_within_genre
+Animation Project 04,Animation,2020,7.7,2610,high evidence,1
+Animation Project 02,Animation,2018,7.3,2199,high evidence,2
+Animation Project 08,Animation,2018,7.2,1530,medium evidence,3
+Comedy Project 02,Comedy,2018,6.8,1340,medium evidence,1
+Comedy Project 01,Comedy,2017,6.6,1507,medium evidence,2
+Comedy Project 03,Comedy,2019,6.6,1038,medium evidence,3
+Documentary Project 05,Documentary,2021,7.7,1697,medium evidence,1
+Documentary Project 08,Documentary,2018,7.1,1823,medium evidence,2
+Documentary Project 07,Documentary,2017,7.1,1676,medium evidence,3
+Drama Project 03,Drama,2019,7.1,2037,high evidence,1
+Drama Project 06,Drama,2022,7.0,1302,medium evidence,2
+Drama Project 04,Drama,2020,6.9,1288,medium evidence,3
+ScienceFiction Project 01,Science Fiction,2017,7.3,2275,high evidence,1
+ScienceFiction Project 06,Science Fiction,2022,6.5,2930,high evidence,2
+ScienceFiction Project 04,Science Fiction,2020,6.3,3393,high evidence,3
+Thriller Project 02,Thriller,2018,7.2,743,medium evidence,1
+Thriller Project 04,Thriller,2020,6.6,2530,high evidence,2
+Thriller Project 08,Thriller,2018,6.5,3684,high evidence,3

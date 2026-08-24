@@ -1,0 +1,7 @@
+genre,genre_group,title_count,mean_imdb_score,mean_runtime_minutes,mean_tmdb_popularity
+Animation,Scripted,8,7.013,83.9,25.84
+Documentary,Factual,8,6.863,87.1,18.51
+Drama,Scripted,8,6.663,114.9,20.94
+Science Fiction,Scripted,8,6.3,117.8,22.93
+Thriller,Scripted,8,6.275,104.4,22.16
+Comedy,Scripted,8,6.263,94.6,20.77
